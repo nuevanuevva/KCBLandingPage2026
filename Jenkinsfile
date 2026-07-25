@@ -18,8 +18,8 @@ pipeline {
         stage('Install & Build') {
             steps {
                 echo '⚙️ Instalando dependencias y construyendo la aplicación Next.js...'
-                // Se asume que Jenkins tiene Node.js y npm instalados
-                sh 'npm ci' 
+                // Usamos npm install en lugar de npm ci al no detectar package-lock.json
+                sh 'npm install' 
                 sh 'npm run build'
                 echo '✅ Aplicación construida.'
             }
@@ -29,9 +29,7 @@ pipeline {
             steps {
                 echo '🚀 Iniciando despliegue de la Landing Page en Azure...'
                 
-                // Usamos el CLI de Azure Static Web Apps (SWA) para desplegar.
-                // Requerimos que @azure/static-web-apps-cli esté instalado globalmente en Jenkins o usar npx.
-                // Usamos npx para no depender de instalaciones globales
+                // Usamos el CLI de Azure Static Web Apps (SWA) para desplgar.
                 sh 'npx @azure/static-web-apps-cli deploy ./out --env production --deployment-token $AZURE_SWA_TOKEN'
             }
         }
