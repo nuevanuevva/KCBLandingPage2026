@@ -62,7 +62,7 @@ export function Contact() {
                   <Phone className="h-5 w-5 text-primary" />
                 </div>
                 <div>
-                  <p className="font-medium text-foreground">WhatsApp</p>
+                  <p className="font-medium text-foreground">WhatsAppJEANPIER</p>
                   <a 
                     href="https://wa.me/51948296112" 
                     target="_blank" 
@@ -79,7 +79,7 @@ export function Contact() {
                   <Clock className="h-5 w-5 text-primary" />
                 </div>
                 <div>
-                  <p className="font-medium text-foreground">Horario</p>
+                  <p className="font-medium text-foreground">HorarioJEANPIER</p>
                   <p className="text-muted-foreground mt-1">
                     Lunes a Viernes: 9:00 - 19:00
                     <br />
