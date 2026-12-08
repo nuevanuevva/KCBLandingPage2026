@@ -23,7 +23,7 @@ export function About() {
               Dedicados a realzar tu belleza natural
             </h2>
             <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-              En Judith Centro de Estética nos especializamos en tratamientos 
+              En KIARA Centro de Belleza nos especializamos en tratamientos 
               que combinan la ciencia más avanzada con técnicas probadas para 
               ofrecerte resultados excepcionales.
             </p>
@@ -48,7 +48,7 @@ export function About() {
             <div className="aspect-[3/4] rounded-2xl bg-secondary overflow-hidden shadow-xl">
               <Image
                 src="/images/about-judith.png"
-                alt="Judith Centro de Estética - Tratamientos corporales especializados en eliminación de celulitis, tonificación y escultura corporal"
+                alt="KIARA Centro de Estética - Tratamientos corporales especializados en eliminación de celulitis, tonificación y escultura corporal"
                 fill
                 className="object-cover object-top"
                 sizes="(max-width: 1024px) 100vw, 50vw"

@@ -21,7 +21,7 @@ export function Header() {
         <div className="flex h-20 items-center justify-between">
           <Link href="/" className="flex items-center gap-2">
             <span className="font-serif text-2xl font-semibold tracking-tight text-foreground">
-              Judith
+              KIARA
             </span>
             <span className="hidden sm:block text-xs uppercase tracking-[0.2em] text-muted-foreground">
               Centro de Belleza
