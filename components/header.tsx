@@ -24,7 +24,7 @@ export function Header() {
               Judith
             </span>
             <span className="hidden sm:block text-xs uppercase tracking-[0.2em] text-muted-foreground">
-              Centro de Estética
+              Centro de Belleza
             </span>
           </Link>
 
