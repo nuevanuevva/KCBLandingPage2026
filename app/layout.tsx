@@ -16,8 +16,8 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: 'Judith Centro de Estetica | Belleza y Bienestar',
-  description: 'Centro de estetica especializado en tratamientos faciales, corporales, acido hialuronico, botox, PRP, maquillaje permanente y mas. Tu belleza en las mejores manos.',
+  title: 'Judith Centro de Belleza | Belleza y Bienestar',
+  description: 'Centro de Belleza especializado en tratamientos faciales, corporales, acido hialuronico, botox, PRP, maquillaje permanente y mas. Tu belleza en las mejores manos.',
   generator: 'v0.app',
   icons: {
     icon: [
